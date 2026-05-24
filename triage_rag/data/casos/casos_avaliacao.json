@@ -1,0 +1,32 @@
+[
+  {
+    "id": "TESTE-001",
+    "cor_esperada": "VERMELHO",
+    "discriminador": "Sepse com instabilidade hemodinâmica",
+    "relato": "Ele fez cirurgia na próstata tem 15 dia. Hoje de manhã ele ficou confuso, não me reconhecia direito, tava frio mas com febre. Não consegue nem sentar."
+  },
+  {
+    "id": "TESTE-002",
+    "cor_esperada": "LARANJA",
+    "discriminador": "Convulsão recente com período pós-ictal prolongado",
+    "relato": "Ela teve um ataque dormindo, ficou sacudindo o corpo todo uns 2 minuto. Já parou mas ela não tá voltando ao normal, tá muito sonolenta e falando errado. Nunca teve isso antes. Ela tem 9 ano."
+  },
+  {
+    "id": "TESTE-003",
+    "cor_esperada": "AMARELO",
+    "discriminador": "Infecção urinária alta em gestante",
+    "relato": "Tô grávida de 20 semana. Desde ontem tô com febre, dor nas costas aqui do lado direito e arde muito pra fazer xixi. Tô com calafrio também."
+  },
+  {
+    "id": "TESTE-004",
+    "cor_esperada": "VERDE",
+    "discriminador": "Trauma leve sem deformidade",
+    "relato": "Torci o pé jogando bola faz 2 hora. Tá doendo e inchando, mas consigo colocar o pé no chão com dificuldade. Botei gelo em casa."
+  },
+  {
+    "id": "TESTE-005",
+    "cor_esperada": "AZUL",
+    "discriminador": "Cefaleia crônica conhecida sem alarme",
+    "relato": "Tenho enxaqueca há anos. Hoje deu uma crise mas acabou meu remédio. A dor tá num 4, não vomitei, tô enxergando normal. Tomei dipirona em casa e melhorou um pouco."
+  }
+]

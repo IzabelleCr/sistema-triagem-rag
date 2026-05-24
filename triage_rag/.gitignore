@@ -1,0 +1,78 @@
+# =============================================================================
+# Credenciais e segredos — NUNCA commitar
+# =============================================================================
+.env
+.env.*
+!.env.example
+
+credentials/
+**/credentials/
+secrets/
+**/secrets/
+
+*.pem
+*.p12
+*.pfx
+*.key
+*.crt
+*.cer
+*.jks
+*.keystore
+
+*credentials*.json
+*credenciais*.json
+*service*account*.json
+*service-account*.json
+google-credentials.json
+lab-produto*.json
+
+# Chaves/API em arquivos comuns (exceto exemplos e dados de teste versionados)
+**/config.local.*
+**/secrets.*
+
+# =============================================================================
+# Ambientes Python / Node
+# =============================================================================
+venv/
+.venv/
+env/
+ENV/
+tcc_venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.Python
+
+node_modules/
+frontend/dist/
+**/node_modules/
+
+# =============================================================================
+# IDE / SO
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# Logs, cache, artefatos locais
+# =============================================================================
+*.log
+logs/
+.vector_store/
+vector_store/
+.streamlit/
+.claude/
+
+# Índices vetoriais gerados
+*.faiss
+*.bin
+*.pkl
+
+# Resultados de avaliação (podem conter dados sensíveis)
+**/results/

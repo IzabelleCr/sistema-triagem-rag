@@ -1,0 +1,58 @@
+[
+  {
+    "id": "AMOSTRA-001",
+    "titulo": "Dor torácica — suspeita coronariana",
+    "categoria": "critico",
+    "cor_esperada": "VERMELHO",
+    "relato": "Tô com uma dor forte no peito faz uns 30 minutos, apertando muito. A dor vai pro braço esquerdo, tô suando frio e meio enjoado. Tenho 58 anos e pressão alta."
+  },
+  {
+    "id": "AMOSTRA-002",
+    "titulo": "Dispneia grave",
+    "categoria": "critico",
+    "cor_esperada": "VERMELHO",
+    "relato": "Não consigo respirar direito, falta de ar muito forte. Não consigo falar frase completa. Começou faz 1 hora e tá piorando."
+  },
+  {
+    "id": "AMOSTRA-003",
+    "titulo": "Sepse pós-operatório — acompanhante",
+    "categoria": "critico",
+    "cor_esperada": "VERMELHO",
+    "relato": "Ele fez cirurgia na próstata tem 15 dias. Hoje de manhã ficou confuso, não me reconhecia, tava frio mas com febre alta. Não consegue nem sentar direito."
+  },
+  {
+    "id": "AMOSTRA-004",
+    "titulo": "Convulsão pediátrica — pós-ictal",
+    "categoria": "urgente",
+    "cor_esperada": "LARANJA",
+    "relato": "Ela teve um ataque dormindo, ficou sacudindo o corpo uns 2 minutos. Já parou mas não tá voltando ao normal, muito sonolenta e falando errado. Tem 9 anos, nunca teve isso."
+  },
+  {
+    "id": "AMOSTRA-005",
+    "titulo": "Pielonefrite em gestante",
+    "categoria": "urgente",
+    "cor_esperada": "AMARELO",
+    "relato": "Tô grávida de 20 semanas. Desde ontem tô com febre, dor nas costas do lado direito e arde muito pra fazer xixi. Tô com calafrio também."
+  },
+  {
+    "id": "AMOSTRA-006",
+    "titulo": "Entorse de tornozelo",
+    "categoria": "baixa",
+    "cor_esperada": "VERDE",
+    "relato": "Torci o pé jogando bola faz 2 horas. Tá doendo e inchando, mas consigo colocar o pé no chão com dificuldade. Botei gelo em casa."
+  },
+  {
+    "id": "AMOSTRA-007",
+    "titulo": "Enxaqueca crônica sem alarme",
+    "categoria": "baixa",
+    "cor_esperada": "AZUL",
+    "relato": "Tenho enxaqueca há anos. Hoje deu uma crise mas acabou meu remédio. A dor tá num 4, não vomitei, tô enxergando normal."
+  },
+  {
+    "id": "AMOSTRA-008",
+    "titulo": "Febre pediátrica",
+    "categoria": "urgente",
+    "cor_esperada": "AMARELO",
+    "relato": "Meu filho de 2 anos com febre 39,5 faz 2 dias. Tá molinho, não quer comer, vomitou 3 vezes hoje."
+  }
+]
